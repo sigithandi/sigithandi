@@ -44,11 +44,11 @@ Product leader with **10+ years of cross-functional experience** bridging produc
 
 #### 3. **High-Throughput Mass Messaging & Blasting Platform**
 * **Overview:** Architected and developed a web-based mass messaging dispatch system for large-scale operational delivery and campaign monitoring.
-* **Tech Stack:** Python, FastAPI, PostgreSQL, Linux (CentOS).
+* **Tech Stack:** Python, FastAPI, PostgreSQL, Linux, windows.
 
 #### 4. **Automated Data Pipelines & QA Smoke-Testing Workflows**
 * **Overview:** Built agentic and self-hosted automation workflows for automated database reporting, UI end-to-end regression testing, and algorithmic market monitoring.
-* **Tech Stack:** Playwright, Python, PostgreSQL, n8n, Google Apps Script.
+* **Tech Stack:** Selenium, Python, PostgreSQL, n8n, Google Apps Script.
 
 ---
 
@@ -63,7 +63,10 @@ Product leader with **10+ years of cross-functional experience** bridging produc
 
 ---
 
+
 ### 📊 GitHub Activity
+
+[![Sigit's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sigithandi&theme=tokyo-night&hide_border=true)](https://github.com/sigithandi)
 
 ### 🤝 Open For Collaboration
 
