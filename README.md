@@ -65,4 +65,7 @@ Product leader with **10+ years of cross-functional experience** bridging produc
 
 ### 📊 GitHub Activity
 
-![Sigit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sigithandi&show_icons=true&theme=tokyonight&hide_border=true)
+### 🤝 Open For Collaboration
+
+![Status](https://img.shields.io/badge/Status-Open_for_Remote_&_Consulting-F5A623?style=for-the-badge)
+![Focus](https://img.shields.io/badge/Focus-Product_Management_%7C_Systems_Architecture_%7C_Automation-1A2744?style=for-the-badge)
